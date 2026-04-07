@@ -1,0 +1,12 @@
+{
+  "brandName": "Coffee Shop",
+  "heroHeadline": "Brewed to Perfection",
+  "subHeadline": "Discover the Art of Coffee",
+  "primaryColor": "#6F4E37",
+  "featureList": [
+    "Handcrafted Espresso Drinks",
+    "Freshly Roasted Beans",
+    "Cozy Atmosphere"
+  ],
+  "ctaText": "Order Now"
+}
